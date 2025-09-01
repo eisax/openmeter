@@ -60,7 +60,7 @@
   "scripts": {
     "lint": "eslint . --format=pretty",
     "format": "prettier --write .",
-    "build": "duel",
+    "build": "node init && duel",
     "generate": "tsx scripts/generate.ts && prettier --write ./src/client/schemas.ts && orval && eslint ./src/zod/index.ts --fix",
     "pretest": "pnpm run build",
     "test": "vitest --run",
