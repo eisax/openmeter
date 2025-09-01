@@ -6,6 +6,8 @@ from azure.core.exceptions import HttpResponseError
 from cloudevents.http import CloudEvent
 from cloudevents.conversion import to_dict
 
+import utils.transport
+import utils.session
 ENDPOINT = environ.get("OPENMETER_ENDPOINT") or "http://localhost:8888"
 token = environ.get("OPENMETER_TOKEN")
 
